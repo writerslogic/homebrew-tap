@@ -1,6 +1,6 @@
 cask "writersproof" do
-  version "2.0.1"
-  sha256 "07587018b3092ba68c9592ef278d98a69918f46eddb6559c6f43e9a5b3c11a47"
+  version "2.0.4"
+  sha256 "fda9a6a6ba104343144250d993ae190d9963069b63e29acce7794ea5298073e8"
 
   url "https://updates.writerslogic.com/WritersProof-#{version}.dmg"
   name "WritersProof"
