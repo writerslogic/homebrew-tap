@@ -33,6 +33,6 @@ class ScrivenerMcp < Formula
     output = pipe_output(bin/"scrivener-mcp", "#{JSON.generate(request)}\n", 0)
     assert_match "\"name\":\"scrivener-mcp\"", output
     assert_match "\"version\":\"#{version}\"", output
-    assert_match "connect Scrivener MCP", shell_output("#{bin}/scrivener-setup --help")
+    assert_match "connect Scrivener MCP", shell_output("#{bin}/scrivener-setup --help 2>&1")
   end
 end
