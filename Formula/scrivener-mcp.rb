@@ -1,8 +1,8 @@
 class ScrivenerMcp < Formula
   desc "MCP server connecting Scrivener to Claude and other AI assistants"
   homepage "https://github.com/writerslogic/scrivener-mcp"
-  url "https://registry.npmjs.org/scrivener-mcp/-/scrivener-mcp-0.15.2.tgz"
-  sha256 "39fc93eb7c4d3c457bf38a5987ff521f37c851cd0384b5339ea0a5430eedec24"
+  url "https://registry.npmjs.org/scrivener-mcp/-/scrivener-mcp-0.15.3.tgz"
+  sha256 "6393d1764d0aecc768c6444513f32681445292cc334a176fec57dcb3303ca950"
   license "AGPL-3.0-only"
 
   depends_on "node"
