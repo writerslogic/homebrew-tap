@@ -1,16 +1,16 @@
 class Writersproof < Formula
   desc "Cryptographic authorship witnessing CLI for writers and creators"
   homepage "https://writerslogic.com"
-  version "2.0.8"
+  version "2.0.9"
   license "AGPL-3.0-only"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://updates.writerslogic.com/cli/writersproof-cli-v2.0.8-aarch64-apple-darwin.tar.gz"
-      sha256 "b903939a48aee074e6460ed8c7befa34f3412652eb2b962dbcc5ac207618e521"
+      url "https://updates.writerslogic.com/cli/writersproof-cli-v2.0.9-aarch64-apple-darwin.tar.gz"
+      sha256 "1879a4a8ca7ba3ec36f7d86e634c56ee24a0f50f541eeeabc2fc89d734e558db"
     else
-      url "https://updates.writerslogic.com/cli/writersproof-cli-v2.0.8-x86_64-apple-darwin.tar.gz"
-      sha256 "b1acdb3dcb1c82975ea6a3f9e3b967687f4d2d30606fa45ed1ebe10a5305ec6a"
+      url "https://updates.writerslogic.com/cli/writersproof-cli-v2.0.9-x86_64-apple-darwin.tar.gz"
+      sha256 "b9a0cacc0ac49d1bee9f58eabb25d8b197a439f129330af2fcd3289ce1ff1c17"
     end
   end
 
@@ -21,11 +21,11 @@ class Writersproof < Formula
   # tap!"), for every user, on every platform. R2 already serves these tarballs.
   on_linux do
     if Hardware::CPU.arm?
-      url "https://updates.writerslogic.com/cli/writersproof-cli-v2.0.8-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "f630d7db94a9ef79b2c1042a7919f38534cfe2b8bf326550732dd8a385b01586"
+      url "https://updates.writerslogic.com/cli/writersproof-cli-v2.0.9-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "d45ab15202dd7b1b867ba235b03b94c7a1d470aa0d89e929fcf1719093461727"
     else
-      url "https://updates.writerslogic.com/cli/writersproof-cli-v2.0.8-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "c8fe49a1a3b2a82efb4d2fe96e8fea86b88084e484a93ade4377644e06a9afca"
+      url "https://updates.writerslogic.com/cli/writersproof-cli-v2.0.9-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "4682bf8e153f329a2aaa353f1dccff9da8e748c57ec3f8be584bfce7c7c9e9ed"
     end
   end
 
