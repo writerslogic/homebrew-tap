@@ -1,9 +1,9 @@
 cask "draftbridge" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.17.0"
-  sha256 arm:   "82789f44daabdd98e22b029792a97789df5f53018826b41f52aca2c8ff1cdc87",
-         intel: "9289b716957760c87ad0db7c79ea08f8443cec0c1b802b51fee790bdee9b34d1"
+  version "0.17.1"
+  sha256 arm:   "548cdef0450f4ce261b59290bc657c230bb66bd35fde12aaed6725db31227cdc",
+         intel: "76e082b7817af2fa4f289f783c6204300c6dfbea789f9de8e0548e5411abb27e"
 
   url "https://updates.writerslogic.com/draftbridge/Draftbridge-#{version}-#{arch}.dmg"
   name "Draftbridge for Scrivener"
@@ -33,7 +33,7 @@ cask "draftbridge" do
   ]
 
   caveats <<~EOS
-    Connecting AI apps needs a Draftbridge license ($9.99, one time, up to 3 Macs):
+    Connecting AI apps needs a Draftbridge license ($9.99, one time, up to 3 computers):
       https://writerslogic.com/draftbridge
 
     Before uninstalling, use Draftbridge's Settings to remove it from your AI apps.
